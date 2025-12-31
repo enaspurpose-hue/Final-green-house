@@ -1,0 +1,536 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+    text-decoration: none;
+    list-style: none;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+.body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+    text-decoration: none;
+    list-style: none;
+    padding-top: 80px;
+
+}
+
+.hero {
+    position: relative;
+    min-height: 100vh;
+    background: url(gh.png) center/cover no-repeat;
+    z-index: 1;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(235, 238, 235, 0.8);
+    z-index: -1;
+}
+
+/* nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 90%;
+    margin: auto;
+    padding-top: 20px;
+} */
+ nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    margin: auto;
+    padding: 20px 20px;
+    position: fixed;  /* ← make the whole nav fixed */
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    background: rgba(255,255,255,0.4); /* optional: keeps nav readable */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1); /* optional shadow */
+}
+
+.all-logo{
+    display: flex;
+
+}
+
+.logo {
+    color: #2b5026;
+    font-size: 30px;
+    font-weight: bolder;
+    transition: .3s;
+    padding: 10px 0;
+    padding-left: 10px;
+   
+}
+
+.logo:hover {
+    transform: translateX(20px);
+}
+
+nav ul {
+    display: flex;
+    align-items: center;
+}
+
+nav ul li {
+    margin: 0 20px;
+}
+
+nav ul li a {
+    font-size: 20px;
+    color: #2b5026;
+    text-transform: uppercase;
+}
+
+nav ul li a:hover {
+    color: #2b5026;
+    border-bottom: 2px solid #2b5026;
+    border-top: 2px solid #2b5026;
+}
+
+.logo-img{
+    height: 50px;
+}
+nav button {
+    background: #2b5026;
+    border: none;
+    color: #fff;
+    padding: 12px 35px;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 2rem;
+    transition: .3s;
+}
+
+nav button:hover {
+    scale: .8;
+}
+
+.content {
+    position: absolute;
+    top: 35%;
+    left: 90px;
+}
+
+h2 {
+    font-size: 50px;
+    text-transform: uppercase;
+    color: #2b5026;
+}
+
+p {
+    font-size: 11px;
+    margin-top: 10px;
+    color: #2b5026;
+}
+
+.content button {
+    margin-top: 50px;
+    background: #2b5026;
+    border: 2px solid #2b5026;
+    color: #fff;
+    padding: 12px 45px;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 2rem;
+    transition: .3s;
+}
+
+.content button:hover {
+    scale: .8;
+}
+
+.content button.know_more {
+    background: transparent;
+    border: 2px solid #2b5026;
+    color: #2b5026;
+    margin-left: 30px;
+}
+
+.content button.know_more:hover {
+    background: #2b5026;
+    color: #eee;
+}
+
+/* -------------------- SECTIONS STYLING + BACKGROUND COLORS -------------------- */
+
+section {
+    padding: 80px 60px;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    box-sizing: border-box;
+    color: #1b8f3a; /* green text */
+    border-top: 1px solid #dbe8d8;
+    border-bottom: 1px solid #dbe8d8;
+}
+
+/* Section background colors */
+.humidity {
+    background-color: #e8f5e4; /* light green */
+    align-items: center;
+}
+.lighting {
+    background-color: #f0fff4; /* pale green */
+    align-items: center;
+}
+.temperature {
+    background-color: #e8ffe8; /* very light green */
+    align-items: center;
+}
+.about {
+   
+    background-color: #f5fff7; /* extremely light green */
+    align-items: center;
+    background-color: #697762;
+}
+
+/* Section content styling */
+section h1 {
+    font-size: 50px;
+    margin-bottom: 25px;
+    font-weight: 700;
+}
+
+.reading-box {
+    background: #f4fdf6;
+    border: 2px solid #1a8f3a;
+    padding: 25px;
+    font-size: 25px;
+    width: 350px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.action-btn {
+    background-color: #1b8f3a;
+    color: white;
+    border: none;
+    padding: 14px 30px;
+    font-size: 18px;
+    border-radius: 15px;
+    cursor: pointer;
+    width: 220px;
+    transition: 0.3s;
+}
+
+.action-btn:hover {
+    transform: scale(0.95);
+    background-color: #15792f;
+}
+
+
+/* newwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww section about us */
+.about h1{
+ 
+    padding-top: 140px;
+    padding-bottom: 50px;
+    color: #e8f5e4;
+}
+.cards {
+  
+    display: flex;
+    /* Responsive behaviour */
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    /* padding: 40px 16px; */
+   
+    
+}
+
+.card {
+    position: relative;
+    width: 300px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 8px 8px 0 rgba(0, 0, 0, 0.15);
+    padding: 16px;
+    margin:  56px 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.card-image {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    overflow: hidden;
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    box-shadow: 0 15px 35px -15px rgba(0, 0, 0, 0.5),
+    0 5px 20px 0 rgba(0, 0, 0, 0.1);
+}
+
+.card-image img {
+    width: 100%;
+    transform: scale(1.2);
+}
+
+.about p {
+    line-height: 24px;
+    letter-spacing: 0.5px;
+    margin-bottom: 12px;
+    text-align: center;
+}
+
+.about .name {
+    margin-top: 80px;
+    font-size: 1.4em;
+    color: #333;
+    font-weight: bold;
+    letter-spacing: 0.8px;
+    margin-bottom: 8px;
+}
+
+.socials {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.about button {
+    margin: 12px 8px;
+    width: 44px;
+    height: 44px;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: opacity 0.4s;
+}
+
+.about button:hover {
+    opacity: 0.8;
+}
+
+.about button i {
+    color: #fff;
+    font-size: 1.4em;
+}
+
+/* Social media colors */
+button.github {
+    background-color: #24292e;
+} 
+
+button.whatsapp {
+    background-color: #25D366;
+}
+
+button.facebook {
+    background-color: #1877F2;
+} 
+
+/* -----------------------style for notifications-------------------------------- */
+
+/* new styles for notification button */
+.notification-btn {
+    background: transparent;
+    border: none;
+    padding: 8px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.3s;
+    position: relative;
+}
+
+.notification-btn:hover {
+    transform: scale(1.1);
+}
+
+.notification-icon {
+    width: 28px;
+    height: 28px;
+    transition: filter 0.3s;
+    filter: brightness(0) saturate(100%) invert(20%) sepia(30%) saturate(1500%) hue-rotate(100deg) brightness(0.5); /* Dark green icon when no notification */
+}
+
+/* Red SVG icon when there's a notification */
+.notification-btn.has-notification .notification-icon {
+    filter: brightness(0) saturate(100%) invert(15%) sepia(100%) saturate(7418%) hue-rotate(0deg) brightness(0.9) contrast(118%);
+}
+
+/* Notification badge/counter */
+.notification-badge {
+    position: absolute;
+    top: -5px;
+    right: -5px;
+    background-color: #ff0000;
+    color: white;
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    font-size: 11px;
+    font-weight: bold;
+    border: 2px solid white;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.notification-badge.show {
+    display: flex;
+}
+
+/* Notification dropdown list */
+.notification-list {
+    position: absolute;
+    top: calc(100% + 10px);
+    right: 0;
+    background: white;
+    border: 2px solid #2b5026;
+    border-radius: 10px;
+    min-width: 300px;
+    max-width: 400px;
+    max-height: 400px;
+    overflow-y: auto;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    z-index: 1001;
+    display: none;
+    padding: 10px;
+}
+
+.notification-list.show {
+    display: block;
+}
+
+.notification-list h3 {
+    color: #2b5026;
+    padding: 10px;
+    margin: 0 0 10px 0;
+    border-bottom: 2px solid #2b5026;
+    font-size: 18px;
+}
+
+.notification-item {
+    padding: 12px;
+    margin: 8px 0;
+    background: #f5fff7;
+    border-left: 4px solid #ff0000;
+    border-radius: 5px;
+    color: #2b5026;
+    font-size: 14px;
+}
+
+.notification-item:last-child {
+    margin-bottom: 0;
+}
+
+.notification-empty {
+    padding: 20px;
+    text-align: center;
+    color: #888;
+    font-style: italic;
+}
+/* end of the new styles for notification button */
+
+
+/* ----------------------End style for notifications ----------------------------- */
+
+/*  ========================================styling for sections temp + light +hum ============================= */
+
+.humidity  {
+    background-color: #e8f5e4; /* light green */
+    display: flex; /* تفعيل flex لأفقية */
+    flex-direction: row; /* ترتيب العناصر أفقياً */
+    justify-content: space-around; /* توزيع المسافة بين المحتوى والصورة */
+    align-items: center; /* محاذاة عمودية */
+    /* padding: 300px 60px; */
+    box-sizing: border-box;
+}
+
+.lighting {
+    display: flex; /* تفعيل flex لأفقية */
+    flex-direction: row; /* ترتيب العناصر أفقياً */
+    justify-content: space-around; /* توزيع المسافة بين المحتوى والصورة */
+    align-items: center; /* محاذاة عمودية */
+    /* padding: 300px 60px; */
+    box-sizing: border-box;}
+
+.temperature {
+    display: flex; /* تفعيل flex لأفقية */
+    flex-direction: row; /* ترتيب العناصر أفقياً */
+    justify-content: space-around; /* توزيع المسافة بين المحتوى والصورة */
+    align-items: center; /* محاذاة عمودية */
+    /* padding: 300px 60px; */
+    box-sizing: border-box;}
+
+
+/* تنسيق data داخل الأقسام */
+section .data {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* عناوين الأقسام */
+section .data h1 {
+    font-size: 2em;
+    color: #333;
+    margin: 0;
+}
+
+/* نص المعلومات */
+section .data div {
+    font-size: 1.8em;
+    color: #555;
+}
+
+/* أزرار التشغيل */
+section .data .action-btn {
+    padding: 10px 20px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 1em;
+    transition: background-color 0.3s;
+}
+
+section .data .action-btn:hover {
+    background-color: #45a049;
+}
+
+/* تنسيق الصورة */
+.humidity img {
+    max-width: 520px;
+    height: auto;
+    border-radius: 10px;
+}
+
+.lighting img {
+    max-width: 645px;
+    height: auto;
+    border-radius: 10px;
+}
+.temperature img {
+    max-width: 630px;
+    height: auto;
+    border-radius: 10px;
+}
+
+

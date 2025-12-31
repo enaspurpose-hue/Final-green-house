@@ -1,0 +1,186 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.1/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto&display=swap"
+      rel="stylesheet"
+    />
+    <title>Greenish</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" href="fave.png" />
+
+    <style>
+      html {
+        scroll-behavior: smooth;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="hero" id="home">
+      <nav class="nav-bar">
+        <div class="all-logo">
+          <img src="fave.png" alt="logo" class="logo-img" />
+          <a href="#home" class="logo">Greenish</a>
+        </div>
+
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#humidity">Humidity</a></li>
+          <li><a href="#lighting">Lighting</a></li>
+          <li><a href="#temperature">Temperature</a></li>
+          <li><a href="#about">About Us</a></li>
+        </ul>
+        <!-- new notification button -->
+            <button id="notificationBtn" class="notification-btn">
+                <img src="notification-icon.svg" alt="Notifications" class="notification-icon">
+                <span id="notificationBadge" class="notification-badge"></span>
+                <div id="notificationList" class="notification-list">
+                    <h3>Notifications</h3>
+                    <div id="notificationItems"></div>
+                </div>
+            </button>
+            <!-- --------------------------------------- -->
+      </nav>
+
+      <div class="content">
+        <h2>
+          Smart Monitoring <br />and Control System <br />
+        </h2>
+        <p>
+          Greenish is designed to enhance plant care efficiency by seamlessly integrating environmental monitoring and control.
+          <br />By connecting a BBC micro:bit to a user-friendly web dashboard via Bluetooth,
+          <br />users can monitor critical factors like soil moisture, light, and temperature in real-time,
+          <br />ensuring optimal conditions for plant growth.
+        </p>
+
+        <button id="connectBtn">Connect BLE</button>
+        <button class="disconnectBtn" id="disconnectBtn">disconnect</button>
+        <div>
+          <br /><br />
+          <div id="status">Status: Not Connected</div>
+        </div>
+      </div>
+    </div>
+
+    <section class="humidity" id="humidity">
+      <div class="data">
+      <h1>Humidity</h1>
+      <div id="soil">Soil Moisture: -- %</div>
+      <button class="action-btn" id="pumpBtn">Water the soil</button>
+      </div>
+      <img src="Monitoring Soil Humidity.png">
+    </section>
+
+    <section class="lighting" id="lighting">
+       <div class="data">
+      <h1>Lighting</h1>
+      <div id="light">Ambient Light: --</div>
+      <button class="action-btn" id="ledBtn">Toggle Light</button>
+       </div>
+        <img src="Lighting section.png">
+    </section>
+
+    <section class="temperature" id="temperature">
+       <div class="data">
+      <h1>Temperature</h1>
+      <div id="temperature1" class="temperature1">Temperature: -- °C</div>
+      <button class="action-btn" id="servoBtn">Open the vent</button>
+       </div>
+         <img src="Temperature section.png">
+    </section>
+
+    <section class="about" id="about">
+      <h1>OUR TEAM</h1>
+
+      <div class="cards">
+        <div class="card">
+          <div class="card-image">
+            <img src="osama.png" alt="Profile image" />
+          </div>
+          <p class="name">Osama Awadallah</p>
+          <p>Web developer</p>
+          <p>
+            Responsible for programming, coding, and controlling the project’s system.
+          </p>
+          <div class="socials">
+            <button class="github"><i class="fab fa-github"></i></button>
+            <button class="whatsapp"><i class="fab fa-whatsapp"></i></button>
+            <button class="facebook">
+              <i class="fab fa-facebook"></i>
+            </button>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-image">
+            <img src="odeh.png" alt="Profile image" />
+          </div>
+          <p class="name">Odeh Rantisi</p>
+          <p>Designer & Builder</p>
+          <p>
+            Responsible for the design, assembly, and construction of the project’s physical components.
+          </p>
+          <div class="socials">
+            <button class="github"><i class="fab fa-github"></i></button>
+            <button class="whatsapp"><i class="fab fa-whatsapp"></i></button>
+            <button class="facebook">
+              <i class="fab fa-facebook"></i>
+            </button>
+          </div>
+        </div>
+
+             <div class="card">
+          <div class="card-image">
+            <img src="cezar.png" alt="Profile image" />
+          </div>
+          <p class="name">Cezar Tannous</p>
+          <p>Designer & Builder</p>
+          <p>
+            Responsible for the design, assembly, and construction of the project’s physical components.
+          </p>
+          <div class="socials">
+            <button class="github"><i class="fab fa-github"></i></button>
+            <button class="whatsapp"><i class="fab fa-whatsapp"></i></button>
+            <button class="facebook">
+              <i class="fab fa-facebook"></i>
+            </button>
+          </div>
+        </div>
+
+
+
+           <div class="card">
+          <div class="card-image">
+            <img src="Kareem.png" alt="Profile image" />
+          </div>
+          <p class="name">kareem</p>
+          <p>Designer & Builder</p>
+          <p>
+            Responsible for the design, assembly, and construction of the project’s physical components.
+          </p>
+          <div class="socials">
+            <button class="github"><i class="fab fa-github"></i></button>
+            <button class="whatsapp"><i class="fab fa-whatsapp"></i></button>
+            <button class="facebook">
+              <i class="fab fa-facebook"></i>
+            </button>
+          </div>
+        </div>
+
+      
+
+      </div>
+
+      
+      <!-- <div class="reading-box">We are in a course please help uss</div>
+      <button class="action-btn">Learn More</button> -->
+    </section>
+
+    <script src="app2.js"></script>
+  </body>
+</html>

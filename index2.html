@@ -1,0 +1,87 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Greenish</title>
+    <link rel="stylesheet" href="style2.css">
+    <link rel="icon" href="fave.png">
+
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body>
+    <div class="hero" id="home">
+        <nav class="nav-bar">
+            <div class="all-logo">
+            <img src="fave.png" alt="logo" class="logo-img">
+            <a href="#home" class="logo">Greenish</a>
+            </div>
+
+
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#humidity" id="navHumidity">Humidity</a></li>
+                <li><a href="#lighting" id="navLighting">Lighting</a></li>
+                <li><a href="#temperature" id="navTemperature">Temperature</a></li>
+                <li><a href="#about">About Us</a></li>
+            </ul>
+            <!-- new notification button -->
+            <button id="notificationBtn" class="notification-btn">
+                <img src="notification-icon.svg" alt="Notifications" class="notification-icon">
+                <span id="notificationBadge" class="notification-badge"></span>
+                <div id="notificationList" class="notification-list">
+                    <h3>Notifications</h3>
+                    <div id="notificationItems"></div>
+                </div>
+            </button>
+        </nav>
+
+        <div class="content">
+            <h2>A Taste Sensation <br> Like No Other</h2>
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Id blanditiis rem debitis quis consequuntur quia  
+                <br>magni  odio saepe exercitationem adipisci beatae, fugit totam omnis . </p>
+
+            <button id="connectBtn">Connect BLE</button>
+            <button class="disconnectBtn" id="disconnectBtn">disconnect</button>
+            <div>
+                <br><br>
+                <div id="status">Status: Not Connected</div>
+
+
+            </div>
+        </div> 
+
+    </div>
+
+    <section class="humidity" id="humidity">
+        <h1>Humidity</h1>
+        <div id="soil">Soil Moisture: -- %</div>
+        <button class="action-btn" id="pumpBtn">water Da plantes</button>
+    </section>
+
+    <section class="lighting" id="lighting">
+        <h1>Lighting</h1>
+        <div id="light">Ambient Light: --</div>
+        <button class="action-btn" id="ledBtn">Toggle Light</button>
+    </section>
+
+    <section class="temperature" id="temperature">
+        <h1>Temperature</h1>
+<div id="temperature1" class="temperature1">Temperature: -- °C</div>
+        <button class="action-btn" id="servoBtn">act Da fanta</button>
+    </section>
+
+    <section class="about" id="about">
+        <h1>About Us</h1>
+        <div class="reading-box">
+            We are in a course please help uss
+        </div>
+        <button class="action-btn">Learn More</button>
+    </section>
+    <script src="app2.js"></script>
+
+</body>
+</html>
